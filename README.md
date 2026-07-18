@@ -83,7 +83,7 @@ How to Run
 
 1. Clone this repository:
 
-git clone <your-repository-url>
+git clone https://github.com/Aleshjaiyadav-dev/Employee-Management-System.gitgi
 
 2. Navigate to the project folder:
 
